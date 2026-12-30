@@ -1,5 +1,5 @@
 ; Target: GradientEditor (https://github.com/azurite581/AviUtl2-GradientEditor)
-; Target Version: v0.8.0
+; Target Version: v0.10.0
 ; Language: 简体中文
 ; Translator(s):
 ;   Nsyw
@@ -89,6 +89,7 @@ UI のサイズ=UI 大小
 [MultiGradient@GradientEditor]
 MultiGradient@GradientEditor=多重渐变@GradientEditor
 強さ=强度
+幅の単位=宽度单位
 幅=宽度
 線形=线形
 円形=圆形
@@ -96,6 +97,7 @@ MultiGradient@GradientEditor=多重渐变@GradientEditor
 矩形ループ=矩形循环
 凸形ループ=凸形循环
 合成モード=混合模式
+円錐形=圆锥形
 通常=正常
 加算=相加
 減算=相减

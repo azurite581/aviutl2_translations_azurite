@@ -1,5 +1,5 @@
 ; Target: GradientEditor (https://github.com/azurite581/AviUtl2-GradientEditor)
-; Target Version: v0.8.0
+; Target Version: v0.10.0
 ; Language: <Language Name>
 ; Translator(s):
 ;   <Name1>
@@ -91,6 +91,7 @@ UI のサイズ=UI Size
 中心X=X Offset
 中心Y=Y Offset
 角度=Angle
+幅の単位=Width Unit
 幅=Width
 形状=Shape
 線形=Linear
@@ -100,6 +101,7 @@ UI のサイズ=UI Size
 円形ループ=Circular Loop
 矩形ループ=Rectangular Loop
 凸形ループ=Convex Loop
+円錐形=Cone
 合成モード=Blending Mode
 通常=Normal
 加算=Add
