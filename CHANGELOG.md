@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [r15] - 2026-12-30
+
+### Changed
+
+- Update the English, Simplified Chinese translation file for the [Gradient Editor v0.10.0](https://github.com/azurite581/AviUtl2-GradientEditor/releases/tag/v0.10.0).
+
 ## [r14] - 2026-10-04
 
 ### Changed
